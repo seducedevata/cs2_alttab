@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+venv/
+env/
+
+# IDE/Cache
+.pytest_cache/
+.qodo/
+.kiro/
+
+# Project-specific
+nonexistent_directory/
+test_app.py
+check_pycaw.py
+setup.py
